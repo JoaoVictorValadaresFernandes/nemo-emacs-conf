@@ -1,0 +1,32 @@
+# Pacotes instalados
+elpa/
+
+# Arquivos compilados
+*.elc
+
+# Cache
+eln-cache/
+
+# Arquivos temporários
+auto-save-list/
+
+# Histórico
+recentf
+
+# Desktop
+.desktop
+
+# Tramp
+tramp
+
+# URL cache
+url/
+
+# Backup
+*~
+
+# Lockfiles
+.#*
+
+# Personalização local
+custom.el
