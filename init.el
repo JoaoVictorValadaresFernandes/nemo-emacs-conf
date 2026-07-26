@@ -4,6 +4,8 @@
 ;; Package Manager
 ;; ==========================================
 
+(setq load-prefer-newer t)
+
 (require 'package)
 
 (setq package-archives
@@ -41,6 +43,7 @@
 (require 'nemo-treesit)
 (require 'nemo-terminal)
 (require 'nemo-java)
+(require 'nemo-treemacs)
 ;; ==========================================
 ;; Custom file
 ;; ==========================================
@@ -51,4 +54,3 @@
 
 (when (file-exists-p custom-file)
   (load custom-file))
-

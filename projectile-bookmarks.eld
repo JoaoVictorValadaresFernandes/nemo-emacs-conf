@@ -1,0 +1,1 @@
+("~/.emacs.d/" "c:/Users/Nemo/Desktop/tomo/tomo-backend/" "c:/Users/Nemo/Desktop/tomo/tomo-frontend/")
